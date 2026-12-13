@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드 코드 운영 틀 — CLAUDE.md + 스킬</title>
+<meta name="description" content="CLAUDE.md와 스킬 폴더만 복사하면 끝나는 클로드 코드 운영 구조 기본 틀.">
+<style>
+:root{--bg:#faf8f5;--fg:#222;--ac:#c4562d;--card:#fff;--mut:#666}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.7}
+main{max-width:760px;margin:0 auto;padding:0 20px 60px}
+header{padding:64px 0 32px}
+h1{font-size:2rem;margin:0 0 12px;line-height:1.3}
+h2{font-size:1.3rem;margin:40px 0 12px;border-left:4px solid var(--ac);padding-left:10px}
+p.lead{font-size:1.1rem;color:var(--mut)}
+.card{background:var(--card);border:1px solid #e6e1d9;border-radius:10px;padding:16px 18px;margin:10px 0}
+.card b{color:var(--ac)}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace;background:#f0ece5;border-radius:6px}
+code{padding:2px 6px}
+pre{padding:14px;overflow:auto}
+a.btn{display:inline-block;background:var(--ac);color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;margin:6px 8px 6px 0}
+a.btn.alt{background:#fff;color:var(--ac);border:1px solid var(--ac)}
+footer{color:var(--mut);font-size:.85rem;margin-top:48px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>클로드 코드 운영 틀<br>CLAUDE.md + 스킬</h1>
+<p class="lead">규칙 메모 한 장과 업무 매뉴얼 폴더. 복사해서 내 프로젝트에 붙이면 클로드가 같은 방식으로 일합니다.</p>
+<a class="btn" href="https://github.com/choongsikim/iruja-claude-kit">저장소 보기</a>
+<a class="btn alt" href="https://www.youtube.com/@tv_claude">유튜브 채널</a>
+</header>
+
+<h2>들어 있는 것</h2>
+<div class="card"><b>CLAUDE.md</b> — 클로드가 작업 시작 때 먼저 읽는 규칙 메모. 목적, 폴더 구조, 금지 사항, 검증 명령.</div>
+<div class="card"><b>four-piece-plan</b> — 작업 전 왜·누가·무엇을·어떻게 4조각을 맞춥니다.</div>
+<div class="card"><b>verify-report</b> — <code>/verify-report</code> 검증 후 결과 보고.</div>
+<div class="card"><b>setup-check</b> — <code>/setup-check</code> 운영 구조 점검.</div>
+<div class="card"><b>shorts-learn</b> — 유튜브·쇼츠 링크 자막을 받아 학습하고, 사실 확인 뒤 규칙에 반영.</div>
+<div class="card"><b>cloudflare-dev</b> — Workers·KV·D1·R2·wrangler 작업 매뉴얼.</div>
+
+<h2>쓰는 법</h2>
+<pre>cp CLAUDE.md /내/프로젝트/
+cp -r .claude /내/프로젝트/</pre>
+<p>복사한 뒤 <code>CLAUDE.md</code>의 목적·폴더 구조·검증 명령을 내 프로젝트에 맞게 고치세요.</p>
+
+<h2>지키는 원칙</h2>
+<div class="card">실계좌 주문·이체·결제는 승인 전에 실행하지 않습니다.</div>
+<div class="card">API 키·토큰·계좌번호는 화면과 커밋에 남기지 않습니다.</div>
+<div class="card">확인하지 않은 명령은 있는 것처럼 쓰지 않고, 사실 확인 후 결론을 냅니다.</div>
+
+<footer>이 페이지는 정적 HTML 한 장입니다.</footer>
+</main>
+</body>
+</html>
